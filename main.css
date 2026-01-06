@@ -1,0 +1,138 @@
+*{
+    font-family: 'Poppins', sans-serif;
+    margin: 0;
+}
+body{
+    background-image: url(./Recursos/Blue\ Backgrounds.png);
+    background-size: cover;
+    background-repeat: no-repeat;
+}
+.main{
+    display: flex;
+    justify-content: center;
+}
+.contenedor{
+    background-color: #F7FBFF;
+    border-radius: 34px;
+    width: 480px;
+    height: auto;
+    margin-top: 100px;
+    margin-bottom: 50px;
+}
+.principal{
+    padding: 50px 40px;
+}
+.superior{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+h2{
+    font-weight: normal;
+    font-size: 16px;
+    margin-top: 20px;
+    text-align:left;
+    color: #313957;
+}
+
+/* Formulario */
+.formulario {
+  width: 100%;
+}
+
+.campos {
+    margin-top: 20px;
+    margin-bottom: 20px;
+    display: flex;
+    flex-direction: column;
+}
+
+.label {
+    font-size: 14px;
+    color: #0C1421;
+    font-weight: 400;
+}
+
+.input {
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    font-size: 14px;
+    transition: border-color 0.3s ease;
+}
+
+.olvido {
+    display: block;
+    text-align: right;
+    font-size: 13px;
+    color: #0078d4;
+    text-decoration: none;
+    margin-bottom: 20px;
+}
+
+.boton {
+    width: 100%;
+    padding: 12px;
+    background-color:#162D3A;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-size: 16px;
+    font-weight: 400;
+    cursor: pointer;
+}
+
+/*linea*/
+h3 {
+    font-size: 14px;
+    color: #223740;
+    font-weight: 400;
+}
+.linea {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    text-align: center;
+    margin: 20px 0;
+}
+.linea::before,
+.linea::after {
+    content: "";
+    flex: 1;
+    border-bottom: 1px solid #CFDFE2;
+    margin: 0 10px;
+}
+
+.inferior {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+.boton-otros {
+    width: 100%;
+    padding: 10px;
+    color: #162D3A;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    font-size: 14px;
+    font-weight: 400;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-top: 10px;
+}
+.icono-otros {
+    margin-right: 10px;
+}
+.user_new {
+    font-size: 15px;
+    color: #313957;
+    margin-top: 20px;
+}
+a {
+    color: #0078d4;
+    text-decoration: none;
+}
